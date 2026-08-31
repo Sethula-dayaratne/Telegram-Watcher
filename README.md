@@ -1,4 +1,4 @@
-# Telegram Watcher
+<img width="892" height="624" alt="image" src="https://github.com/user-attachments/assets/fe932342-8ce9-4157-825f-20faab9e3186" /># Telegram Watcher
 
 A lightweight Windows desktop application for monitoring selected Telegram users and receiving instant desktop notifications when they send a new private message.
 
@@ -19,8 +19,7 @@ A lightweight Windows desktop application for monitoring selected Telegram users
 - Self-contained Windows x64 release
 
 ## Screenshots
-
-_Add screenshots here._
+<img width="1029" height="709" alt="shot_01" src="https://github.com/user-attachments/assets/88b2df00-7b78-4e9a-a18c-ff1da5f25f9b" />
 
 ## Requirements
 
@@ -63,11 +62,3 @@ User configuration is stored locally at:
 `%LOCALAPPDATA%\TelegramWatcher\config.json`
 
 Private configuration files are intentionally excluded from this repository.
-
-## Building From Source
-
-Clone the repository:
-
-```powershell
-git clone https://github.com/YOUR_USERNAME/TelegramWatcher.git
-cd TelegramWatcher
