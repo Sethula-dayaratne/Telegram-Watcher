@@ -1,5 +1,3 @@
-<img width="892" height="624" alt="image" src="https://github.com/user-attachments/assets/fe932342-8ce9-4157-825f-20faab9e3186" /># Telegram Watcher
-
 A lightweight Windows desktop application for monitoring selected Telegram users and receiving instant desktop notifications when they send a new private message.
 
 ## Features
