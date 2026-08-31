@@ -1,0 +1,61 @@
+# ============================================================
+# Build output
+# ============================================================
+
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# ============================================================
+# PRIVATE CONFIGURATION
+# ============================================================
+
+# Never commit Telegram API credentials
+config.json
+
+# Private configuration backups
+config.*.json
+
+# Telegram session files
+*.session
+*.session-journal
+
+# ============================================================
+# Local publish/build folders
+# ============================================================
+
+publish/
+installer/
+
+# ============================================================
+# User-specific files
+# ============================================================
+
+*.local
+*.private
